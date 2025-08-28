@@ -1,20 +1,17 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# myPythonDockerRepo
+This a python based app and containerized.
+you can clone - https://github.com/akannan1087/myPythonDockerRepo/.
+This repo also have Jenkinsfile for automating the following:
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+- Automating Docker image creation
+- Automating Docker image upload
+- Automating Docker container provisioning
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+You can configure pipeline in your Jenkins instance(Docker also installed) by creating a Declarative pipeline.
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
-
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+Make sure you do the following:
+1. Create Credentials for connecting to Docker registry
+2. Create scripted pipeline using Jenkinsfile from this repo
+3. Change registry per your user name = "your_username/mypython-app-may20"
+4. Update your credentials ID in Pipeline you are creating.
+5. Open port 8096 in Ec2 instance.
